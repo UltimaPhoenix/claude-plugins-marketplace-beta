@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "devcoach",
-      "version": "2.10.0-next.938.g618bf4e",
+      "version": "2.10.0-next.940.ga77bf23",
       "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. Bundles the devcoach MCP server, the Stop hooks and the coaching skill.",
       "author": {
         "name": "UltimaPhoenix",
@@ -33,8 +33,8 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-2.10.0-next.938.g618bf4e.zip",
-        "sha256": "18e2c4bd7535cb3ab609a21ce1c2cdd8b8ea5bf384b231909598019c06ea8b46"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-2.10.0-next.940.ga77bf23.zip",
+        "sha256": "d2b93c7b1854a74b78ffc5a24b8956e6f6d3573d46956814ff2d7a406f146ebd"
       }
     }
   ]
