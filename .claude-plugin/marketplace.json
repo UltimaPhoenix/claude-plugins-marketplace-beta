@@ -8,8 +8,8 @@
   "plugins": [
     {
       "name": "devcoach",
-      "version": "2.13.0-next.1001.g0ef8674",
-      "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. Bundles the devcoach MCP server, the Stop hooks and the coaching skill.",
+      "version": "2.14.0-next.1011.g6937d9c",
+      "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. Brings the devcoach MCP server, the two hooks that pace the lessons and the devcoach skill.",
       "author": {
         "name": "UltimaPhoenix",
         "url": "https://github.com/UltimaPhoenix"
@@ -33,8 +33,39 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-2.13.0-next.1001.g0ef8674.zip",
-        "sha256": "6e78811b43d720f5e00d0adeece8758ee51555f221cd811126b9254a0d09d919"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-2.14.0-next.1011.g6937d9c.zip",
+        "sha256": "cbb0300a1a1ea26a27a96c0c515911b4d752450c9b13cd29d1d2ff51d10baa2d"
+      }
+    },
+    {
+      "name": "devcoach-cli",
+      "version": "2.14.0-next.1011.g6937d9c",
+      "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. No MCP server: the hooks pace the lessons and Claude Code runs devcoach's operations as shell commands (devcoach-cli api).",
+      "author": {
+        "name": "UltimaPhoenix",
+        "url": "https://github.com/UltimaPhoenix"
+      },
+      "homepage": "https://ultimaphoenix.github.io/dev-coach/",
+      "repository": "https://github.com/UltimaPhoenix/dev-coach",
+      "license": "AGPL-3.0-only",
+      "category": "learning",
+      "keywords": [
+        "coaching",
+        "learning",
+        "mentoring",
+        "cli",
+        "developer-tools"
+      ],
+      "tags": [
+        "coaching",
+        "learning",
+        "cli",
+        "beta"
+      ],
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-cli-plugin-archive-2.14.0-next.1011.g6937d9c.zip",
+        "sha256": "4cff8bd960665749cfba86c99be44c57146ebc93d1f1295a399817e6d11f6e27"
       }
     }
   ]
