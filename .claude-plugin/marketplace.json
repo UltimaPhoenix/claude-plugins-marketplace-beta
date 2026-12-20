@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "devcoach",
-      "version": "2.14.0-next.1033.g3e681b9",
+      "version": "2.14.0-next.1035.g25c6c56",
       "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. Brings the devcoach MCP server, the two hooks that pace the lessons and the devcoach skill.",
       "author": {
         "name": "UltimaPhoenix",
@@ -33,13 +33,13 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-2.14.0-next.1033.g3e681b9.zip",
-        "sha256": "555cf0306a5c8fe2d484ba560cda4d9f2ff7b4604823dbc7945fb6dcbcc93e8d"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-2.14.0-next.1035.g25c6c56.zip",
+        "sha256": "380502d4e2c3185e2a802b9fa2d1ceec3f4367b4c442714ac579e76b2f82fce1"
       }
     },
     {
       "name": "devcoach-cli",
-      "version": "2.14.0-next.1033.g3e681b9",
+      "version": "2.14.0-next.1035.g25c6c56",
       "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. No MCP server: the hooks pace the lessons and Claude Code runs devcoach's operations as shell commands (devcoach-cli api).",
       "author": {
         "name": "UltimaPhoenix",
@@ -64,8 +64,8 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-cli-plugin-archive-2.14.0-next.1033.g3e681b9.zip",
-        "sha256": "bc92e01161feeccb47d6076231d0a37c26fe731c7eff296a6f2f626162c2ec4f"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-cli-plugin-archive-2.14.0-next.1035.g25c6c56.zip",
+        "sha256": "db0f6301575345e3894aee804964a027e414a2fe2fd3da23d7741a7672c0126b"
       }
     }
   ]
