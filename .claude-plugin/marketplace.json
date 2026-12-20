@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "devcoach",
-      "version": "2.14.0-next.1044.gee7d214",
+      "version": "3.1.0-next.1047.ge001088",
       "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. Brings the devcoach MCP server, the two hooks that pace the lessons and the devcoach skill.",
       "author": {
         "name": "UltimaPhoenix",
@@ -33,13 +33,13 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-2.14.0-next.1044.gee7d214.zip",
-        "sha256": "a3cbd29adcbf41043d8e0f2f7ed5a487359d74f50d9641f7e77baffd483496fe"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-3.1.0-next.1047.ge001088.zip",
+        "sha256": "1358ace1b6fb7802eae573844ad76d4fe9654cfb4d2c2ac03cedced91f86bae2"
       }
     },
     {
       "name": "devcoach-cli",
-      "version": "2.14.0-next.1044.gee7d214",
+      "version": "3.1.0-next.1047.ge001088",
       "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. No MCP server: the hooks pace the lessons and Claude Code runs devcoach's operations as shell commands (devcoach-cli api).",
       "author": {
         "name": "UltimaPhoenix",
@@ -64,8 +64,8 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-cli-plugin-archive-2.14.0-next.1044.gee7d214.zip",
-        "sha256": "7c9990fb93e20e3c7ef4ca905359206f44aabf54a44dd9eaa35b65c1665b9adf"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-cli-plugin-archive-3.1.0-next.1047.ge001088.zip",
+        "sha256": "f1712aec6bdfa539295631e7d468e99bbb1968d999014c1b367dcc5d0b18baa8"
       }
     }
   ]
