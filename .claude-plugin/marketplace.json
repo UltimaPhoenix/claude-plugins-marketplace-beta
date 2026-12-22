@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "devcoach",
-      "version": "3.1.0-next.1072.ga0cfe12",
+      "version": "3.1.0-next.1074.gd05ea95",
       "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. Brings the devcoach MCP server, the two hooks that pace the lessons and the devcoach skill.",
       "author": {
         "name": "UltimaPhoenix",
@@ -33,13 +33,13 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-3.1.0-next.1072.ga0cfe12.zip",
-        "sha256": "60537c6e8f83de3664d7c7966e437ae330b7ef42907d3edd3951869269999247"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-plugin-archive-3.1.0-next.1074.gd05ea95.zip",
+        "sha256": "b0144ef8948575a6558dec39e55a3fba463e9b2d9923b3ed1d0666d2f1e21b86"
       }
     },
     {
       "name": "devcoach-cli",
-      "version": "3.1.0-next.1072.ga0cfe12",
+      "version": "3.1.0-next.1074.gd05ea95",
       "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. No MCP server: the hooks pace the lessons and Claude Code runs devcoach's operations as shell commands (devcoach-cli api).",
       "author": {
         "name": "UltimaPhoenix",
@@ -64,8 +64,8 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-cli-plugin-archive-3.1.0-next.1072.ga0cfe12.zip",
-        "sha256": "8dc5942e1ecbe25b0ce03dd241849c19701fee6b3ccd5d4211d83fc7e8108743"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/next/devcoach-cli-plugin-archive-3.1.0-next.1074.gd05ea95.zip",
+        "sha256": "b022769195010784c3b6e901441a979fb0d996ca0641078d9edc8cb31b7b39d7"
       }
     }
   ]
